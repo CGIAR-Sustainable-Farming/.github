@@ -14,6 +14,12 @@ This organization hosts research software, data workflows and analytical tools f
 
 Explore the [repositories](https://github.com/orgs/CGIAR-Sustainable-Farming/repositories) and the [Evidence for Resilient Agriculture (ERAg) resource](https://cgiar-sustainable-farming.github.io/ERAg/). Each repository documents its own purpose, status, contributors and licence.
 
+## Find and publish datasets on Hugging Face
+
+[CGIAR-SFP on Hugging Face](https://huggingface.co/CGIAR-SFP) hosts public datasets from the program. Anyone can browse and download them without signing in. Start with the [ERA–Carob dataset card](https://huggingface.co/datasets/CGIAR-SFP/era-carob) for agronomic observations, seasonal weather, daily site histories, source terms and examples.
+
+To publish or maintain a dataset under CGIAR-SFP, contact [Peter Steward](mailto:P.Steward@cgiar.org) with your Hugging Face username, dataset name and the work you need to do. For a correction to an existing public dataset, you can open a discussion or propose an edit on its Hugging Face page.
+
 ## Our history
 
 This GitHub organization was previously named **EiA2030**, supporting CGIAR's **Excellence in Agronomy** initiative. On **6 November 2026**, it was renamed **CGIAR-Sustainable-Farming** to support the broader Sustainable Farming program while retaining existing repositories and their development history.
